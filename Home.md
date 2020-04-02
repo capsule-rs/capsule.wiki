@@ -1,1 +1,1 @@
-Welcome to the capsule wiki!
+Welcome to the Capsule wiki!
