@@ -1,9 +1,10 @@
 ## When releasing to crates.io:
  - Remove path dependencies
- - Updates:
-   - html_root_url.
-   - Cargo.toml, including documentation link
-   - README.md
-   - Check lib.rs/ffi crate DPDK-version
-   - Update CHANGELOG.md.
-   - Create/upload git tag.
+ - (Possible) Updates:
+   - html_root_url in core/lib.rs
+   - All Cargo.toml versions 
+   - README.md (including version information)
+   - Check lib.rs/ffi crate info for DPDK versions, as well as versions ok'ed for Rust, rr. 
+   - Update CHANGELOG.md when necessary
+   - Create/upload git tag for reach release
+   - Check release against sandbox-container Rust/DPDK/rr versions
