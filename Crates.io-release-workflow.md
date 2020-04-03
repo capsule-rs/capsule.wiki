@@ -8,3 +8,4 @@
    - Update CHANGELOG.md when necessary
    - Create/upload git tag for reach release
    - Check release against sandbox-container Rust/DPDK/rr versions
+   - Update examples and bench Cargos w/ core versions
