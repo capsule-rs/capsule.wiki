@@ -2,7 +2,7 @@
  - Remove path dependencies
  - (Possible) Updates:
    - html_root_url in core/lib.rs
-   - All Cargo.toml versions 
+   - Check Cargo.toml versions and documentation urls. 
    - README.md (including version information)
    - Check lib.rs/ffi crate info for DPDK versions, as well as versions ok'ed for Rust, rr. 
    - Update CHANGELOG.md when necessary
