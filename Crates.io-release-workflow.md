@@ -14,3 +14,4 @@
     ```shell
     cargo +nightly doc --lib --no-deps --features capsule-ffi/rustdoc,full
     ```
+  - think about preview release to ensure docs.rs/crate.io 👍 
