@@ -8,7 +8,7 @@
    - Update CHANGELOG.md when necessary
    - Create/upload git tag for reach release
    - Check release against sandbox-container Rust/DPDK/rr versions
-   - Update examples and bench Cargos w/ core versions
+   - Update examples and bench Cargos w/ core versions on minor/major versions
 - Docs
   - run docs for core (and ffi) via:
     ```shell
