@@ -1,6 +1,6 @@
 ## When releasing to crates.io:
- - Remove path dependencies
- - (Possible) Updates:
+- Remove path dependencies
+- (Possible) Updates:
    - html_root_url in core/lib.rs
    - Check Cargo.toml versions and documentation urls. 
    - README.md (including version information)
@@ -9,3 +9,8 @@
    - Create/upload git tag for reach release
    - Check release against sandbox-container Rust/DPDK/rr versions
    - Update examples and bench Cargos w/ core versions
+- Docs
+  - run docs for core (and ffi) via:
+    ```shell
+    cargo +nightly doc --lib --no-deps --features capsule-ffi/rustdoc,full
+    ```
